@@ -1,32 +1,30 @@
 # 👋 Hi, I'm BerZ (Carlos Bernal)
 
-**Applied AI Engineer · Data & BI Analyst · Process Automation (`Python · AWS · n8n · SQL`)**  
-🌐 [Portfolio (GitHub Pages)](https://berz-ai.github.io) · 🔗 [LinkedIn](https://www.linkedin.com/in/carlos-bernal-applied-ai) · ✉️ cafeberz@gmail.com
+**Applied AI Engineer · Data & BI Analyst · Full-Stack & Automation (`Python · Next.js · AWS · n8n · SQL`)**  
+🌐 [Portfolio (GitHub Pages)](https://berz-ai.github.io) · 🚀 [SaaS & AI Agency Live Demo](https://berz-ai.github.io/nextjs-saas-ai-showcase/) · 🔗 [LinkedIn](https://www.linkedin.com/in/carlos-bernal-applied-ai) · ✉️ cafeberz@gmail.com
 
 ---
 
 ## 🎯 About Me
-Master's graduate in **Applied Artificial Intelligence** (Instituto Europeo de Posgrado — IEP, Madrid) and **Advanced Executive Program in Applied AI** (RED SUMMA Education), complemented by certifications in **Business Analytics & Big Data**, **Power BI Advanced**, and **Tableau Advanced**.
+Master's graduate in **Applied Artificial Intelligence** (Instituto Europeo de Posgrado — IEP, 74 ECTS) and **Advanced Executive Program in Applied AI** (RED SUMMA Education), complemented by certifications in **Business Analytics & Big Data**, **Power BI Advanced**, and **Tableau Advanced**.
 
-I combine **10+ years of experience in commercial operations, CRM, and KPI analytics** with hands-on engineering in **Python, Machine Learning, Deep Learning, LLMs, Cloud (`AWS / GCP / Azure`), Docker, and workflow automation (`n8n`)**.
-
----
-
-## 🛠️ Tech Stack
-- **Languages & Web:** Python, SQL (PostgreSQL), TypeScript, JavaScript, Next.js, Astro, HTML, CSS
-- **AI & ML:** Generative AI (LLMs, AWS Bedrock, Prompt Engineering), Machine Learning, Deep Learning (CNNs, Transformers), NLP, Computer Vision (YOLOv8), Time Series, Recommender Systems
-- **Data & BI:** Power BI (DAX / Power Query), Tableau, Excel, ETL & Data Quality
-- **Automation & Cloud:** n8n, REST APIs, Web Scraping, Multi-Agent Workflows (Swarm), Docker, Linux, AWS, Git/GitHub
+I combine **10+ years of experience in commercial operations, CRM, and KPI analytics** with production engineering in **Python, Machine Learning, Computer Vision (YOLOv8), RAG/LLMs, Cloud (`AWS / Docker`), SQL, Next.js, and workflow automation (`n8n`)**.
 
 ---
 
 ## 📌 Featured Repositories
-- **[GIA_CASO_3](https://github.com/BerZ-AI/GIA_CASO_3)** — Generative AI application integrating **AWS Bedrock** & OpenRouter in Python with technical limit analysis.
-- **[IEP-GIA](https://github.com/BerZ-AI/IEP-GIA)** — Applied Generative AI & structured Prompt Engineering application in Python.
+| Project | Stack | Highlights |
+|---|---|---|
+| **[commercial-bi-anomaly-pipeline](https://github.com/BerZ-AI/commercial-bi-anomaly-pipeline)** | `Python` `SQL` `ML` `Power BI` | Commercial data quality checks, KPI anomaly detection, sales forecasting & BI-ready exports (`pytest` verified). |
+| **[n8n-ai-crm-orchestrator](https://github.com/BerZ-AI/n8n-ai-crm-orchestrator)** | `n8n` `FastAPI` `AI Agents` `Docker` | Webhook ingestion, LLM lead scoring, CRM sync & exportable `n8n` workflow JSON (`pytest` verified). |
+| **[yolov8-vision-inspector-api](https://github.com/BerZ-AI/yolov8-vision-inspector-api)** | `YOLOv8` `Computer Vision` `FastAPI` | Object detection REST microservice with confidence scores & annotated image outputs (`pytest` verified). |
+| **[enterprise-rag-eval-kit](https://github.com/BerZ-AI/enterprise-rag-eval-kit)** | `RAG` `AWS Bedrock` `LLM Eval` `FastAPI` | Hybrid retrieval + automated faithfulness & citation groundedness evaluation (`pytest` verified). |
+| **[nextjs-saas-ai-showcase](https://github.com/BerZ-AI/nextjs-saas-ai-showcase)** | `Next.js` `TypeScript` `UI/UX` | High-craft SaaS & AI agency showcase with interactive ROI/quote calculator ([Live Demo](https://berz-ai.github.io/nextjs-saas-ai-showcase/)). |
+| **[GIA_CASO_3](https://github.com/BerZ-AI/GIA_CASO_3)** | `Python` `AWS Bedrock` `OpenRouter` | Generative AI integration with technical rate/limit benchmarking. |
 
 ---
 
-## 🎓 Education & Credentials
-- **Máster en Inteligencia Artificial Aplicada (74 ECTS)** — Instituto Europeo de Posgrado (IEP), 2025–2026
-- **Advanced Executive Program in Applied Artificial Intelligence** — RED SUMMA Education, 2026
-- **Business Analytics & Big Data · Power BI Avanzado · Tableau Avanzado**
+## 🛠️ Tech Stack
+- **AI & ML:** LLMs, RAG Evaluation, AWS Bedrock, Prompt Engineering, Machine Learning, Deep Learning (CNNs, Transformers), NLP, Computer Vision (YOLOv8), Time Series, Recommender Systems
+- **Data & BI:** Power BI (DAX / Power Query), Tableau, Excel, SQL (PostgreSQL / SQLite), ETL & Data Quality
+- **Full-Stack & Automation:** Python (FastAPI/Flask), Next.js, TypeScript, Astro, n8n, REST APIs, Webhooks, Docker, Linux, AWS, Git/GitHub
