@@ -1,7 +1,7 @@
 # 👋 Hi, I'm BerZ (Carlos Bernal)
 
 **Applied AI Engineer · Data & BI Analyst · Process Automation (`Python · AWS · n8n · SQL`)**  
-📍 Colombia · 🌐 [Portfolio (GitHub Pages)](https://berz-ai.github.io) · 🔗 [LinkedIn](https://www.linkedin.com/in/carlos-bernal-applied-ai) · ✉️ cafeberz@gmail.com
+🌐 [Portfolio (GitHub Pages)](https://berz-ai.github.io) · 🔗 [LinkedIn](https://www.linkedin.com/in/carlos-bernal-applied-ai) · ✉️ cafeberz@gmail.com
 
 ---
 
