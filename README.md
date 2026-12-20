@@ -1,7 +1,7 @@
-# 👋 Hi, I'm BerZ (Carlos Bernal)
+# 👋 Hi, I'm IronCoder (Carlos Bernal)
 
 **Applied AI Engineer · Data & BI Analyst · Full-Stack & Automation (`Python · Next.js · AWS · n8n · SQL`)**  
-🌐 [Portfolio (GitHub Pages)](https://berz-ai.github.io) · 🚀 [SaaS & AI Agency Live Demo](https://berz-ai.github.io/nextjs-saas-ai-showcase/) · 🔗 [LinkedIn](https://www.linkedin.com/in/carlos-bernal-applied-ai) · ✉️ cafeberz@gmail.com
+🌐 [Portfolio (GitHub Pages)](https://ironncoder.github.io) · 🚀 [SaaS & AI Agency Live Demo](https://ironncoder.github.io/nextjs-saas-ai-showcase/) · 🔗 [LinkedIn](https://www.linkedin.com/in/carlos-bernal-applied-ai) · ✉️ cafeberz@gmail.com
 
 ---
 
@@ -15,12 +15,12 @@ I combine **10+ years of experience in commercial operations, CRM, and KPI analy
 ## 📌 Featured Repositories
 | Project | Stack | Highlights |
 |---|---|---|
-| **[commercial-bi-anomaly-pipeline](https://github.com/BerZ-AI/commercial-bi-anomaly-pipeline)** | `Python` `SQL` `ML` `Power BI` | Commercial data quality checks, KPI anomaly detection, sales forecasting & BI-ready exports (`pytest` verified). |
-| **[n8n-ai-crm-orchestrator](https://github.com/BerZ-AI/n8n-ai-crm-orchestrator)** | `n8n` `FastAPI` `AI Agents` `Docker` | Webhook ingestion, LLM lead scoring, CRM sync & exportable `n8n` workflow JSON (`pytest` verified). |
-| **[yolov8-vision-inspector-api](https://github.com/BerZ-AI/yolov8-vision-inspector-api)** | `YOLOv8` `Computer Vision` `FastAPI` | Object detection REST microservice with confidence scores & annotated image outputs (`pytest` verified). |
-| **[enterprise-rag-eval-kit](https://github.com/BerZ-AI/enterprise-rag-eval-kit)** | `RAG` `AWS Bedrock` `LLM Eval` `FastAPI` | Hybrid retrieval + automated faithfulness & citation groundedness evaluation (`pytest` verified). |
-| **[nextjs-saas-ai-showcase](https://github.com/BerZ-AI/nextjs-saas-ai-showcase)** | `Next.js` `TypeScript` `UI/UX` | High-craft SaaS & AI agency showcase with interactive ROI/quote calculator ([Live Demo](https://berz-ai.github.io/nextjs-saas-ai-showcase/)). |
-| **[GIA_CASO_3](https://github.com/BerZ-AI/GIA_CASO_3)** | `Python` `AWS Bedrock` `OpenRouter` | Generative AI integration with technical rate/limit benchmarking. |
+| **[commercial-bi-anomaly-pipeline](https://github.com/IronnCoder/commercial-bi-anomaly-pipeline)** | `Python` `SQL` `ML` `Power BI` | Commercial data quality checks, KPI anomaly detection, sales forecasting & BI-ready exports (`pytest` verified). |
+| **[n8n-ai-crm-orchestrator](https://github.com/IronnCoder/n8n-ai-crm-orchestrator)** | `n8n` `FastAPI` `AI Agents` `Docker` | Webhook ingestion, LLM lead scoring, CRM sync & exportable `n8n` workflow JSON (`pytest` verified). |
+| **[yolov8-vision-inspector-api](https://github.com/IronnCoder/yolov8-vision-inspector-api)** | `YOLOv8` `Computer Vision` `FastAPI` | Object detection REST microservice with confidence scores & annotated image outputs (`pytest` verified). |
+| **[enterprise-rag-eval-kit](https://github.com/IronnCoder/enterprise-rag-eval-kit)** | `RAG` `AWS Bedrock` `LLM Eval` `FastAPI` | Hybrid retrieval + automated faithfulness & citation groundedness evaluation (`pytest` verified). |
+| **[nextjs-saas-ai-showcase](https://github.com/IronnCoder/nextjs-saas-ai-showcase)** | `Next.js` `TypeScript` `UI/UX` | High-craft SaaS & AI agency showcase with interactive ROI/quote calculator ([Live Demo](https://ironncoder.github.io/nextjs-saas-ai-showcase/)). |
+| **[GIA_CASO_3](https://github.com/IronnCoder/GIA_CASO_3)** | `Python` `AWS Bedrock` `OpenRouter` | Generative AI integration with technical rate/limit benchmarking. |
 
 ---
 
