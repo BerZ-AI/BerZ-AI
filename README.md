@@ -1,7 +1,7 @@
 # 👋 Hi, I'm IronCoder
 
 **Applied AI Engineer · Data & BI Analyst · Full-Stack & Automation (`Python · Next.js · AWS · n8n · SQL`)**  
-🌐 [Portfolio (GitHub Pages)](https://ironncoder.github.io) · 🚀 [SaaS & AI Agency Live Demo](https://ironncoder.github.io/nextjs-saas-ai-showcase/) · 🔗 [LinkedIn](https://www.linkedin.com/in/carlos-bernal-applied-ai) · ✉️ hakaifire@proton.me
+🌐 [Portfolio (GitHub Pages)](https://ironncoder.github.io) · 🚀 [SaaS & AI Agency Live Demo](https://ironncoder.github.io/nextjs-saas-ai-showcase/) · ✉️ hakaifire@proton.me
 
 ---
 
