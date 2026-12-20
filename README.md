@@ -1,30 +1,23 @@
-# 👋 Hi, I'm BerZ
+# BerZ
 
-**Applied AI Engineer · Data & BI Analyst · Full-Stack & Automation (`Python · Next.js · AWS · n8n · SQL`)**  
-🌐 [Portfolio (GitHub Pages)](https://berz-ai.github.io) · 🚀 [SaaS & AI Agency Live Demo](https://berz-ai.github.io/nextjs-saas-ai-showcase/) · ✉️ hakaifire@proton.me
+Applied AI, data pipelines, and web automation.  
+[Portfolio](https://berz-ai.github.io) · [SaaS demo](https://berz-ai.github.io/nextjs-saas-ai-showcase/) · hakaifire@proton.me
 
----
+I finished a Master's in Applied Artificial Intelligence at IEP (74 ECTS) and the Advanced Executive Program in Applied AI at RED SUMMA Education, alongside Power BI Advanced, Tableau Advanced, and Business Analytics certifications. Before moving full time into AI and data, I spent over 10 years inside commercial teams managing CRMs, SLAs, and sales KPIs. That background shapes what I build: fewer toys, more pipelines and interfaces people actually use.
 
-## 🎯 About Me
-Master's graduate in **Applied Artificial Intelligence** (Instituto Europeo de Posgrado — IEP, 74 ECTS) and **Advanced Executive Program in Applied AI** (RED SUMMA Education), complemented by certifications in **Business Analytics & Big Data**, **Power BI Advanced**, and **Tableau Advanced**.
+## Projects
 
-I combine **10+ years of experience in commercial operations, CRM, and KPI analytics** with production engineering in **Python, Machine Learning, Computer Vision (YOLOv8), RAG/LLMs, Cloud (`AWS / Docker`), SQL, Next.js, and workflow automation (`n8n`)**.
-
----
-
-## 📌 Featured Repositories
-| Project | Stack | Highlights |
+| Repo | Stack | What it does |
 |---|---|---|
-| **[commercial-bi-anomaly-pipeline](https://github.com/BerZ-AI/commercial-bi-anomaly-pipeline)** | `Python` `SQL` `ML` `Power BI` | Commercial data quality checks, KPI anomaly detection, sales forecasting & BI-ready exports (`pytest` verified). |
-| **[n8n-ai-crm-orchestrator](https://github.com/BerZ-AI/n8n-ai-crm-orchestrator)** | `n8n` `FastAPI` `AI Agents` `Docker` | Webhook ingestion, LLM lead scoring, CRM sync & exportable `n8n` workflow JSON (`pytest` verified). |
-| **[yolov8-vision-inspector-api](https://github.com/BerZ-AI/yolov8-vision-inspector-api)** | `YOLOv8` `Computer Vision` `FastAPI` | Object detection REST microservice with confidence scores & annotated image outputs (`pytest` verified). |
-| **[enterprise-rag-eval-kit](https://github.com/BerZ-AI/enterprise-rag-eval-kit)** | `RAG` `AWS Bedrock` `LLM Eval` `FastAPI` | Hybrid retrieval + automated faithfulness & citation groundedness evaluation (`pytest` verified). |
-| **[nextjs-saas-ai-showcase](https://github.com/BerZ-AI/nextjs-saas-ai-showcase)** | `Next.js` `TypeScript` `UI/UX` | High-craft SaaS & AI agency showcase with interactive ROI/quote calculator ([Live Demo](https://berz-ai.github.io/nextjs-saas-ai-showcase/)). |
-| **[GIA_CASO_3](https://github.com/BerZ-AI/GIA_CASO_3)** | `Python` `AWS Bedrock` `OpenRouter` | Generative AI integration with technical rate/limit benchmarking. |
+| [commercial-bi-anomaly-pipeline](https://github.com/BerZ-AI/commercial-bi-anomaly-pipeline) | Python, SQL, scikit-learn, Power BI | Validates sales data, flags KPI anomalies, forecasts revenue, and exports star-schema CSVs. |
+| [n8n-ai-crm-orchestrator](https://github.com/BerZ-AI/n8n-ai-crm-orchestrator) | n8n, FastAPI, SQLite, Docker | Captures form webhooks, scores leads with an LLM (or rule-based fallback), and syncs to a CRM. |
+| [yolov8-vision-inspector-api](https://github.com/BerZ-AI/yolov8-vision-inspector-api) | YOLOv8, FastAPI, Docker | REST API for object detection with JSON bounding boxes and a mock mode for CPU-only CI. |
+| [enterprise-rag-eval-kit](https://github.com/BerZ-AI/enterprise-rag-eval-kit) | RAG, AWS Bedrock, FastAPI | Hybrid TF-IDF/LSA retrieval with automated checks for faithfulness and grounded citations. |
+| [nextjs-saas-ai-showcase](https://github.com/BerZ-AI/nextjs-saas-ai-showcase) | Next.js, TypeScript, Tailwind | Interactive agency site with ROI/quote calculator and webhook lead form ([live demo](https://berz-ai.github.io/nextjs-saas-ai-showcase/)). |
+| [GIA_CASO_3](https://github.com/BerZ-AI/GIA_CASO_3) | Python, AWS Bedrock, OpenRouter | Compares model behavior, limits, and responses across AWS Bedrock and OpenRouter. |
 
----
+## Stack
 
-## 🛠️ Tech Stack
-- **AI & ML:** LLMs, RAG Evaluation, AWS Bedrock, Prompt Engineering, Machine Learning, Deep Learning (CNNs, Transformers), NLP, Computer Vision (YOLOv8), Time Series, Recommender Systems
-- **Data & BI:** Power BI (DAX / Power Query), Tableau, Excel, SQL (PostgreSQL / SQLite), ETL & Data Quality
-- **Full-Stack & Automation:** Python (FastAPI/Flask), Next.js, TypeScript, Astro, n8n, REST APIs, Webhooks, Docker, Linux, AWS, Git/GitHub
+- **AI and ML:** LLMs, RAG evaluation, AWS Bedrock, prompt engineering, scikit-learn, PyTorch, TensorFlow, NLP, YOLOv8, time series forecasting.
+- **Data and BI:** SQL (PostgreSQL, SQLite), Power BI (DAX, Power Query), Tableau, Excel, ETL, data validation.
+- **Web and ops:** Python (FastAPI, Flask), Next.js, TypeScript, Astro, n8n, REST APIs, webhooks, Docker, Linux, AWS, Git.
